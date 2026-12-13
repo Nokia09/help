@@ -1,0 +1,16 @@
+{
+  "name": "rustudio-vercel-mcp-gateway",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Vercel-hosted MCP Gateway for Rustudio via Android HTTPS polling relay",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "npx vercel dev",
+    "deploy": "npx vercel --prod"
+  },
+  "dependencies": {
+    "@upstash/redis": "^1.34.3"
+  }
+}
